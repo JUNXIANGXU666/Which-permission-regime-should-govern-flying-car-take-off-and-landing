@@ -1,0 +1,9 @@
+network,tolerance_pct,contexts,k4_permits,k8_permits,choice_changes,admission_changes,k4_choices_infeasible_under_k8,largest_forgone_k4_pp,largest_forgone_k8_pp
+grid,0.0,128,10,8,3,2,3,1.5281526926103184,1.4178246656166849
+grid,1.0,128,44,37,7,7,0,0.23239788887914337,0.0
+grid,5.0,128,45,37,8,8,0,0.0,0.0
+grid,10.0,128,45,37,8,8,0,0.0,0.0
+sioux,0.0,128,1,1,0,0,0,1.6135581512161212,1.288969236648918
+sioux,1.0,128,7,7,2,0,1,0.9389992685478799,0.8162478446409493
+sioux,5.0,128,7,7,1,0,0,0.0,0.0
+sioux,10.0,128,7,7,1,0,0,0.0,0.0
