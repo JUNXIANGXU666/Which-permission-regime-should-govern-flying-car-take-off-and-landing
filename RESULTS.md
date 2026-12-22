@@ -31,12 +31,15 @@ A row in [reference.csv](results/network/reference.csv) describes one permission
 | What changes the mean journey time and the use of capacity? | C.1–C.4 | [Components](results/network/case_diagnostics.csv), [nominal comparisons](results/network/reference.csv), [spare capacity](results/network/spare_capacity.csv), [hourly delay](results/network/hourly_delay.csv) |
 | How do site numbers, routes and budgets interact? | C.5–C.8 | [Retained routes](results/network/nested_itinerary_sensitivity.csv), [reselected routes](results/network/assignments.csv), [time per flight](results/network/journey_components.csv), [budget allocation](results/network/budget_allocation.csv) |
 | When do time savings disappear? | C.9 | [Break-even values](results/network/crossings.csv), [points along each curve](results/network/occupation_scan.csv) |
-| Which journeys become longer? | C.10–C.13 | [Burden by zone](results/network/burden_magnitude_summary.csv), [zone and OD comparisons](results/network/protection.csv), [choices by tolerance](results/network/policy_selection.csv) |
+| Which journeys become longer? | C.10, C.12–C.13 | [Burden by zone](results/network/burden_magnitude_summary.csv), [zone and OD comparisons](results/network/protection.csv), [choices by tolerance](results/network/policy_selection.csv) |
+| What if flight capability is concentrated in certain origins or on long trips? | C.11 | [Spatial distribution](results/network/capability.csv) |
 | Do the objective and route set affect decisions? | C.14–C.16 | [Inclusive cost](results/network/inclusive_decision_summary.csv), [route sets by context](results/network/k8_decisions_by_context.csv), [decision summary](results/network/k8_decision_summary.csv) |
 | How sensitive are the results to traffic, distance and interruptions? | C.17–C.22 | [Road delay parameters](results/network/assignments.csv), [distance bands](results/network/nominal_flight_od_distance.csv), [distance and duration](results/network/targeted_sensitivity.csv), [waiting](results/network/waiting_on_road.csv), [busiest approach](results/network/busiest_approach.csv) |
-| How much approach capacity is required? | E.1–E.2 | [Hours, sites and capacity](results/cities/capacity_envelopes.csv) |
+| Which traffic observations enter the analysis? | E.1 | [Profile preparation](src/profiles.py) produces the local summary in `work/city/analysis/data_summary.csv` |
+| How much approach capacity is required? | E.2 | [Hours, sites and capacity](results/cities/capacity_envelopes.csv) |
 | How does closure timing affect delay? | E.3–E.4 | [Single approach](results/network/point_queue.csv), [grouped movements](results/network/closure_groups.csv), [city delays](results/cities/queue_summary.csv), [clustering](results/cities/clustering_summary.csv) |
-| How often does a rule based on 2024 traffic hold in 2025? | E.5 | [Matched hours](results/cities/temporal_transfer.csv), [hours close to the threshold](results/cities/paired_near_threshold.csv) |
+| How much of the sample can be matched across years? | E.5 | [The matching analysis](src/timing.py) produces `work/city/analysis/paired_sample_coverage.csv` locally |
+| How often does a rule based on 2024 traffic hold in 2025? | E.6 | [Matched hours](results/cities/temporal_transfer.csv), [hours close to the threshold](results/cities/paired_near_threshold.csv) |
 
 ## Count cases without counting a comparison twice
 
